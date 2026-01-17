@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  background-color: #020617;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: rgba(6, 182, 212, 0.3); 
+}
